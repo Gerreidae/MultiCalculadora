@@ -1,6 +1,6 @@
 ﻿namespace MultiCalculadora
 {
-    partial class Form1
+    partial class MultiCalculadora
     {
         /// <summary>
         ///  Required designer variable.
@@ -53,6 +53,7 @@
             button1.TabIndex = 1;
             button1.Text = "Basico";
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // label2
             // 
